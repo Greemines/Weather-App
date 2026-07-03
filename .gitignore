@@ -1,0 +1,6 @@
+# Local environment variables (Secret Keys)
+.env
+
+# Python cache folders (automatically generated files you don't need on GitHub)
+__pycache__/
+*.pyc
